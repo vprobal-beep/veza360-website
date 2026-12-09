@@ -35,7 +35,10 @@ Then open [http://localhost:5173](http://localhost:5173).
 
 ## Developer handoff notes
 
-- **Contact form submission (`contact.js`)**: Submitting the form currently builds a `mailto:info@veza360.com` draft rather than posting to a backend API or form service. Wire this to your production form endpoint before launch.
-- **Placeholder links & phone**: Footers and `contact.html` use placeholder phone `+1 234 5678` (`tel:+12345678`), and Privacy Policy / Terms & Conditions links point to `#contact` or `mailto:info@veza360.com` until dedicated legal pages are added.
-- **Image optimization**: `assets/figma/it-qa/hero.png` (`4096×2734` PNG) and `assets/figma/engineering/hero.jpg` (`4096×2732` JPEG) are high-resolution source files; consider resizing/compressing to WebP or optimized JPEG for production performance.
-- **SEO & metadata**: Add a favicon, Open Graph tags, and `<meta name="description">` on `about.html` and `contact.html` before launch.
+- **Contact form submission (`contact.js`)**: Submitting the form currently builds a `mailto:info@veza360.com` draft rather than posting to a backend API or form service. Wire this to your production form endpoint or CRM before launch.
+- **Explainer video (`platform.html`)**: Features a high-performance YouTube facade (`5UPY77ATC8g`) with custom poster, centered play button, and privacy-enhanced embed (`youtube-nocookie.com`) that loads only on user click.
+- **Process animation (`engineering.html`)**: The *Our Process* sequence is gated behind an `IntersectionObserver` that starts only after scrolling into view. It plays a sequential entrance: faster icon completion, title from the left, and description from the right.
+- **Partner logo marquee (`index.html`)**: The *Trusted by Industry Leaders* section uses CSS keyframe looping with seamless infinite duplication, hover-to-pause, and accessible reduced-motion fallback.
+- **Image optimization**: All raster images and Figma exports under `assets/` have been optimized and resized to web-ready dimensions (total asset weight reduced by over 88% from 102 MB to ~11.7 MB).
+- **Placeholder links & phone**: Footers and `contact.html` use placeholder phone `+1 234 5678` (`tel:+12345678`), and Privacy Policy / Terms & Conditions links point to `mailto:info@veza360.com` until dedicated legal pages are linked.
+- **SEO & metadata**: Recommended to configure custom favicon, Open Graph social share tags, and analytics scripts prior to production launch.
