@@ -30,7 +30,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 - `contact.js` — Custom accessible dropdown controllers (inquiry interest & mobile FAQ selector), FAQ category switching, and `mailto:` inquiry draft builder.
 
 ### Assets
-- `assets/hero_image_home.png`, `assets/hero-loop-source.png`, `assets/veza360-hero-orbit*.mov` — Home hero artwork and loop media.
+- `assets/veza360-hero.webp` — Home hero artwork.
 - `assets/figma/` — Local SVG icons and photography organized by page (`platform/`, `engineering/`, `it-qa/`, `about/`, `contact/`).
 
 ## Developer handoff notes
