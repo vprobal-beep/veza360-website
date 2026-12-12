@@ -1,6 +1,6 @@
 # Veza 360 Website
 
-Responsive static multi-page marketing website for **Veza 360** built with semantic HTML, CSS, and vanilla JavaScript. Page imagery and Figma exports are stored locally under `assets/`. Fonts use `Outfit`, `Montserrat`, and `Inter` via Google Fonts with system fallbacks.
+Responsive static multi-page marketing website for **Veza 360** built with semantic HTML, CSS, and vanilla JavaScript. Page imagery and Figma exports are stored locally under `assets/`. Fonts use `Outfit` (headings and body) and `Montserrat` (wordmark) via Google Fonts with system fallbacks.
 
 ## Run locally
 
@@ -30,7 +30,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 - `contact.js` — Custom accessible dropdown controllers (inquiry interest & mobile FAQ selector), FAQ category switching, and `mailto:` inquiry draft builder.
 
 ### Assets
-- `assets/veza360-hero.webp` — Home hero artwork.
+- `assets/veza360-hero-front.webp` — Home hero artwork (paired with the pure-CSS SVG telemetry overlay in `index.html` and `styles.css`, with reduced-motion fallback).
 - `assets/figma/` — Local SVG icons and photography organized by page (`platform/`, `engineering/`, `it-qa/`, `about/`, `contact/`).
 
 ## Developer handoff notes
@@ -39,6 +39,6 @@ Then open [http://localhost:5173](http://localhost:5173).
 - **Explainer video (`platform.html`)**: Features a high-performance YouTube facade (`5UPY77ATC8g`) with custom poster, centered play button, and privacy-enhanced embed (`youtube-nocookie.com`) that loads only on user click.
 - **Process animation (`engineering.html`)**: The *Our Process* sequence is gated behind an `IntersectionObserver` that starts only after scrolling into view. It plays a sequential entrance: faster icon completion, title from the left, and description from the right.
 - **Partner logo marquee (`index.html`)**: The *Trusted by Industry Leaders* section uses CSS keyframe looping with seamless infinite duplication, hover-to-pause, and accessible reduced-motion fallback.
-- **Image optimization**: All raster images and Figma exports under `assets/` have been optimized and resized to web-ready dimensions (total asset weight reduced by over 88% from 102 MB to ~11.7 MB).
+- **Image optimization**: All raster images and Figma exports under `assets/` have been optimized and resized to web-ready dimensions (86 active assets, ~10.8 MB total).
 - **Placeholder links & phone**: Footers and `contact.html` use placeholder phone `+1 234 5678` (`tel:+12345678`), and Privacy Policy / Terms & Conditions links point to `mailto:info@veza360.com` until dedicated legal pages are linked.
 - **SEO & metadata**: Recommended to configure custom favicon, Open Graph social share tags, and analytics scripts prior to production launch.
