@@ -8,8 +8,8 @@
     <title>Veza 360 — Technology That Connects Your Business</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Montserrat:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=33" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=59" />
   </head>
   <body>
     <header class="site-header">
@@ -40,10 +40,17 @@
       <section class="hero" id="home" aria-labelledby="hero-title">
         <div class="hero-media" aria-hidden="true">
           <div class="hero-media-frame">
-            <img class="hero-visual" src="assets/veza360-hero.webp" width="1493" height="640" alt="" fetchpriority="high" />
+            <img class="hero-visual" src="assets/veza360-hero-front.webp?v=9" width="1493" height="640" alt="" fetchpriority="high" />
             <svg class="hero-overlay" viewBox="0 0 1493 640" preserveAspectRatio="xMidYMid slice" focusable="false">
               <defs>
                 <filter id="hero-green-glow" x="-80%" y="-80%" width="260%" height="260%">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+                <filter id="hero-red-glow" x="-80%" y="-80%" width="260%" height="260%">
                   <feGaussianBlur stdDeviation="5" result="blur" />
                   <feMerge>
                     <feMergeNode in="blur" />
@@ -57,101 +64,181 @@
                     <feMergeNode in="SourceGraphic" />
                   </feMerge>
                 </filter>
-                <linearGradient id="phone-card-fill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#f4f8fc" />
-                  <stop offset="100%" stop-color="#edf3fa" />
-                </linearGradient>
                 <clipPath id="phoneScreenClip">
-                  <rect x="3" y="3" width="108" height="120" rx="11" ry="11" />
+                  <rect x="1127" y="388" width="103" height="178" rx="9" ry="9" />
                 </clipPath>
               </defs>
 
               <g class="hero-streams" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#hero-cyan-glow)">
-                <path class="hero-stream-base" d="M 871 510 L 945 555 L 1036 499" pathLength="100" />
-                <path class="hero-stream-base" d="M 1276 545 L 1228 573 L 1147 525" pathLength="100" />
-                <path class="hero-stream-base" d="M 1362 234 L 1428 273 L 1378 303" pathLength="100" />
+                <path class="hero-stream-base" d="M 684 405 L 684 319 Q 684 307 696 307 L 715 307" pathLength="100" />
+                <path class="hero-stream-base" d="M 750 530 L 846 530 Q 858 530 858 518 L 858 483" pathLength="100" />
+                <path class="hero-stream-base" d="M 1032 483 L 1032 518 Q 1032 530 1044 530 L 1111 530" pathLength="100" />
+                <path class="hero-stream-base" d="M 1059 155 L 1059 128 Q 1059 116 1071 116 L 1221 116" pathLength="100" />
+                <path class="hero-stream-base" d="M 1289 205 L 1289 251 Q 1289 263 1277 263 L 1187 263" pathLength="100" />
+                <path class="hero-stream-base" d="M 1246 380 L 1325 380" pathLength="100" />
 
-                <path class="hero-stream data-stream hero-stream-1" d="M 871 510 L 945 555 L 1036 499" pathLength="100" />
-                <path class="hero-stream data-stream hero-stream-2" d="M 1276 545 L 1228 573 L 1147 525" pathLength="100" />
-                <path class="hero-stream data-stream hero-stream-3" d="M 1362 234 L 1428 273 L 1378 303" pathLength="100" />
+                <path class="hero-stream data-stream hero-stream-1" d="M 684 405 L 684 319 Q 684 307 696 307 L 715 307" pathLength="100" />
+                <path class="hero-stream data-stream hero-stream-2" d="M 750 530 L 846 530 Q 858 530 858 518 L 858 483" pathLength="100" />
+                <path class="hero-stream data-stream hero-stream-3" d="M 1032 483 L 1032 518 Q 1032 530 1044 530 L 1111 530" pathLength="100" />
+                <path class="hero-stream data-stream hero-stream-4" d="M 1059 155 L 1059 128 Q 1059 116 1071 116 L 1221 116" pathLength="100" />
+                <path class="hero-stream data-stream hero-stream-5" d="M 1289 205 L 1289 251 Q 1289 263 1277 263 L 1187 263" pathLength="100" />
+                <path class="hero-stream data-stream hero-stream-6" d="M 1246 380 L 1325 380" pathLength="100" />
               </g>
 
               <g class="hero-donuts" fill="none" stroke-linecap="round" filter="url(#hero-cyan-glow)">
-                <ellipse class="hero-donut-track" cx="1284.5" cy="370" rx="16" ry="10.2" pathLength="100" />
-                <ellipse class="hero-donut hero-donut-1" cx="1284.5" cy="370" rx="16" ry="10.2" pathLength="100" />
+                <circle class="hero-donut-track" cx="1370.5" cy="317.5" r="22.2" pathLength="100" />
+                <circle class="hero-donut hero-donut-1" cx="1370.5" cy="317.5" r="22.2" pathLength="100" />
 
-                <ellipse class="hero-donut-track" cx="1322" cy="348" rx="16" ry="10.2" pathLength="100" />
-                <ellipse class="hero-donut hero-donut-2" cx="1322" cy="348" rx="16" ry="10.2" pathLength="100" />
+                <circle class="hero-donut-track" cx="1370.5" cy="378.5" r="22.2" pathLength="100" />
+                <circle class="hero-donut hero-donut-2" cx="1370.5" cy="378.5" r="22.2" pathLength="100" />
 
-                <ellipse class="hero-donut-track" cx="1359" cy="327" rx="16" ry="10.2" pathLength="100" />
-                <ellipse class="hero-donut hero-donut-3" cx="1359" cy="327" rx="16" ry="10.2" pathLength="100" />
+                <circle class="hero-donut-track" cx="1370.5" cy="440.5" r="22.2" pathLength="100" />
+                <circle class="hero-donut hero-donut-3" cx="1370.5" cy="440.5" r="22.2" pathLength="100" />
               </g>
 
-              <g class="hero-phone-screen" transform="matrix(0.8333 -0.4912 0.8333 0.5714 983 443)">
-                <g clip-path="url(#phoneScreenClip)">
-                  <rect class="hero-phone-backdrop" x="3" y="3" width="108" height="120" rx="11" ry="11" fill="url(#phone-card-fill)" />
-                  <g class="phone-scroll-list">
-                    <g class="hero-phone-list-set">
-                      <circle class="hero-skeleton-avatar" cx="14" cy="15" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="10" width="56" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="17" width="36" height="2.8" rx="1.4" />
-                      <circle class="hero-skeleton-dot" cx="97" cy="15" r="3.6" />
+              <g class="hero-donut-values" text-anchor="middle" dominant-baseline="central">
+                <text class="hero-donut-num hero-donut-step-1 hero-donut-val-1" x="1370.5" y="317.8">54%</text>
+                <text class="hero-donut-num hero-donut-step-2 hero-donut-val-1" x="1370.5" y="317.8">61%</text>
+                <text class="hero-donut-num hero-donut-step-3 hero-donut-val-1" x="1370.5" y="317.8">69%</text>
+                <text class="hero-donut-num hero-donut-step-4 hero-donut-val-1" x="1370.5" y="317.8">76%</text>
+                <text class="hero-donut-num hero-donut-step-5 hero-donut-val-1" x="1370.5" y="317.8">82%</text>
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="39" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="34" width="62" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="41" width="42" height="2.8" rx="1.4" />
+                <text class="hero-donut-num hero-donut-step-1 hero-donut-val-2" x="1370.5" y="378.8">42%</text>
+                <text class="hero-donut-num hero-donut-step-2 hero-donut-val-2" x="1370.5" y="378.8">51%</text>
+                <text class="hero-donut-num hero-donut-step-3 hero-donut-val-2" x="1370.5" y="378.8">59%</text>
+                <text class="hero-donut-num hero-donut-step-4 hero-donut-val-2" x="1370.5" y="378.8">68%</text>
+                <text class="hero-donut-num hero-donut-step-5 hero-donut-val-2" x="1370.5" y="378.8">76%</text>
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="63" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="58" width="52" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="65" width="38" height="2.8" rx="1.4" />
-                      <circle class="hero-skeleton-dot" cx="97" cy="63" r="3.6" />
+                <text class="hero-donut-num hero-donut-step-1 hero-donut-val-3" x="1370.5" y="440.8">62%</text>
+                <text class="hero-donut-num hero-donut-step-2 hero-donut-val-3" x="1370.5" y="440.8">68%</text>
+                <text class="hero-donut-num hero-donut-step-3 hero-donut-val-3" x="1370.5" y="440.8">74%</text>
+                <text class="hero-donut-num hero-donut-step-4 hero-donut-val-3" x="1370.5" y="440.8">81%</text>
+                <text class="hero-donut-num hero-donut-step-5 hero-donut-val-3" x="1370.5" y="440.8">86%</text>
+              </g>
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="87" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="82" width="58" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="89" width="34" height="2.8" rx="1.4" />
+              <g class="hero-phone-screen" clip-path="url(#phoneScreenClip)">
+                <g class="phone-scroll-list">
+                  <g class="hero-phone-list-set">
+                    <rect class="hero-phone-card" x="1130" y="394" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="408" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="402" width="46" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="410" width="32" height="3" rx="1.5" />
+                    <circle class="hero-skeleton-dot" cx="1216" cy="408" r="3.6" />
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="111" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="106" width="54" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="113" width="40" height="2.8" rx="1.4" />
-                      <circle class="hero-skeleton-dot" cx="97" cy="111" r="3.6" />
-                    </g>
-                    <g class="hero-phone-list-set" transform="translate(0 120)">
-                      <circle class="hero-skeleton-avatar" cx="14" cy="15" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="10" width="56" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="17" width="36" height="2.8" rx="1.4" />
-                      <circle class="hero-skeleton-dot" cx="97" cy="15" r="3.6" />
+                    <rect class="hero-phone-card" x="1130" y="430" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="444" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="438" width="54" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="446" width="38" height="3" rx="1.5" />
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="39" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="34" width="62" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="41" width="42" height="2.8" rx="1.4" />
+                    <rect class="hero-phone-card" x="1130" y="466" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="480" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="474" width="42" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="482" width="34" height="3" rx="1.5" />
+                    <circle class="hero-skeleton-dot" cx="1216" cy="480" r="3.6" />
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="63" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="58" width="52" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="65" width="38" height="2.8" rx="1.4" />
-                      <circle class="hero-skeleton-dot" cx="97" cy="63" r="3.6" />
+                    <rect class="hero-phone-card" x="1130" y="502" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="516" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="510" width="50" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="518" width="30" height="3" rx="1.5" />
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="87" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="82" width="58" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="89" width="34" height="2.8" rx="1.4" />
+                    <rect class="hero-phone-card" x="1130" y="538" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="552" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="546" width="44" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="554" width="36" height="3" rx="1.5" />
+                  </g>
+                  <g class="hero-phone-list-set" transform="translate(0 180)">
+                    <rect class="hero-phone-card" x="1130" y="394" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="408" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="402" width="46" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="410" width="32" height="3" rx="1.5" />
+                    <circle class="hero-skeleton-dot" cx="1216" cy="408" r="3.6" />
 
-                      <circle class="hero-skeleton-avatar" cx="14" cy="111" r="4" />
-                      <rect class="hero-skeleton-bar" x="24" y="106" width="54" height="4" rx="2" />
-                      <rect class="hero-skeleton-sub" x="24" y="113" width="40" height="2.8" rx="1.4" />
-                      <circle class="hero-skeleton-dot" cx="97" cy="111" r="3.6" />
-                    </g>
+                    <rect class="hero-phone-card" x="1130" y="430" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="444" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="438" width="54" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="446" width="38" height="3" rx="1.5" />
+
+                    <rect class="hero-phone-card" x="1130" y="466" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="480" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="474" width="42" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="482" width="34" height="3" rx="1.5" />
+                    <circle class="hero-skeleton-dot" cx="1216" cy="480" r="3.6" />
+
+                    <rect class="hero-phone-card" x="1130" y="502" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="516" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="510" width="50" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="518" width="30" height="3" rx="1.5" />
+
+                    <rect class="hero-phone-card" x="1130" y="538" width="97" height="28" rx="7" />
+                    <circle class="hero-skeleton-avatar" cx="1142" cy="552" r="5" />
+                    <rect class="hero-skeleton-bar" x="1152" y="546" width="44" height="4.2" rx="2.1" />
+                    <rect class="hero-skeleton-sub" x="1152" y="554" width="36" height="3" rx="1.5" />
+                  </g>
+                </g>
+              </g>
+
+              <g class="hero-gas-monitor">
+                <g class="hero-gas-state hero-gas-state-green">
+                  <g class="hero-gas-leds" filter="url(#hero-green-glow)">
+                    <rect class="hero-gas-led hero-gas-led-green" x="650.5" y="433" width="5.5" height="34" rx="2.75" ry="2.75" />
+                    <rect class="hero-gas-led hero-gas-led-green" x="739" y="433" width="5.5" height="34" rx="2.75" ry="2.75" />
+                    <rect class="hero-gas-lcd-bg hero-gas-lcd-bg-green" x="670" y="431.5" width="54.5" height="36" rx="2.5" ry="2.5" />
+                  </g>
+                  <g class="hero-gas-lcd hero-gas-lcd-green">
+                    <text class="hero-lcd-label" x="673.5" y="440">EX</text>
+                    <text class="hero-lcd-val" x="675" y="446.5">0%LEL</text>
+
+                    <text class="hero-lcd-label" x="699" y="440">O2</text>
+                    <text class="hero-lcd-val" x="700" y="446.5">20.9%VOL</text>
+
+                    <text class="hero-lcd-label" x="673.5" y="456.5">H2S</text>
+                    <text class="hero-lcd-val" x="676" y="463">0PPM</text>
+
+                    <text class="hero-lcd-label" x="699" y="456.5">CO</text>
+                    <text class="hero-lcd-val" x="701.5" y="463">0PPM</text>
+                  </g>
+                </g>
+
+                <g class="hero-gas-state hero-gas-state-red">
+                  <g class="hero-gas-leds" filter="url(#hero-red-glow)">
+                    <rect class="hero-gas-led hero-gas-led-red" x="650.5" y="433" width="5.5" height="34" rx="2.75" ry="2.75" />
+                    <rect class="hero-gas-led hero-gas-led-red" x="739" y="433" width="5.5" height="34" rx="2.75" ry="2.75" />
+                    <rect class="hero-gas-lcd-bg hero-gas-lcd-bg-red" x="670" y="431.5" width="54.5" height="36" rx="2.5" ry="2.5" />
+                  </g>
+                  <g class="hero-gas-lcd hero-gas-lcd-red">
+                    <text class="hero-lcd-label" x="673.5" y="440">EX</text>
+                    <text class="hero-lcd-val" x="674.5" y="446.5">10%LEL</text>
+
+                    <text class="hero-lcd-label" x="699" y="440">O2</text>
+                    <text class="hero-lcd-val" x="700" y="446.5">19.2%VOL</text>
+
+                    <text class="hero-lcd-label" x="673.5" y="456.5">H2S</text>
+                    <text class="hero-lcd-val" x="675.5" y="463">12PPM</text>
+
+                    <text class="hero-lcd-label" x="699" y="456.5">CO</text>
+                    <text class="hero-lcd-val" x="701" y="463">35PPM</text>
                   </g>
                 </g>
               </g>
 
               <g class="hero-statuses" filter="url(#hero-green-glow)">
-                <ellipse class="hero-status-halo hero-status-1" cx="1067" cy="160.5" rx="14" ry="9" />
-                <ellipse class="hero-status-core hero-status-1" cx="1067" cy="160.5" rx="8.5" ry="5.5" />
+                <circle class="hero-status-halo hero-status-1" cx="714.8" cy="306.3" r="9" />
+                <circle class="hero-status-core hero-status-1" cx="714.8" cy="306.3" r="4.5" />
 
-                <ellipse class="hero-status-halo hero-status-2" cx="1152" cy="503.5" rx="14" ry="9" />
-                <ellipse class="hero-status-core hero-status-2" cx="1152" cy="503.5" rx="8.5" ry="5.5" />
+                <circle class="hero-status-halo hero-status-2" cx="858.1" cy="482.2" r="9" />
+                <circle class="hero-status-core hero-status-2" cx="858.1" cy="482.2" r="4.5" />
 
-                <circle class="hero-status-halo hero-status-3" cx="868" cy="506" r="8" />
-                <circle class="hero-status-core hero-status-3" cx="868" cy="506" r="4" />
+                <circle class="hero-status-halo hero-status-3" cx="1109.3" cy="528.8" r="9" />
+                <circle class="hero-status-core hero-status-3" cx="1109.3" cy="528.8" r="4.5" />
+
+                <circle class="hero-status-halo hero-status-4" cx="1219.2" cy="116.2" r="9" />
+                <circle class="hero-status-core hero-status-4" cx="1219.2" cy="116.2" r="4.5" />
+
+                <circle class="hero-status-halo hero-status-5" cx="1187.6" cy="263.9" r="9" />
+                <circle class="hero-status-core hero-status-5" cx="1187.6" cy="263.9" r="4.5" />
+
+                <circle class="hero-status-halo hero-status-6" cx="1324.2" cy="379" r="9" />
+                <circle class="hero-status-core hero-status-6" cx="1324.2" cy="379" r="4.5" />
               </g>
             </svg>
           </div>
