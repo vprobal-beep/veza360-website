@@ -470,6 +470,18 @@ button {
   opacity: 0;
 }
 
+.ex-empty-box {
+  fill: rgba(255, 255, 255, 0.08);
+  stroke: rgba(218, 238, 255, 0.55);
+  stroke-width: 1.4;
+}
+
+.ex-mask-card {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
 .hero-phone-card {
   fill: rgba(255, 255, 255, 0.16);
   stroke: rgba(255, 255, 255, 0.22);
@@ -678,6 +690,58 @@ button {
 
   .hero-donut-check {
     animation: hero-donut-check 5.4s linear infinite;
+  }
+
+  .hero-scene-exchange .hero-donut-1 {
+    animation-name: ex-donut-ring-1;
+  }
+
+  .hero-scene-exchange .hero-donut-2 {
+    animation-name: ex-donut-ring-2;
+  }
+
+  .hero-scene-exchange .hero-donut-3 {
+    animation-name: ex-donut-ring-3;
+  }
+
+  .hero-scene-exchange .hero-donut-step-1 {
+    animation-name: ex-donut-step-1;
+  }
+
+  .hero-scene-exchange .hero-donut-step-2 {
+    animation-name: ex-donut-step-2;
+  }
+
+  .hero-scene-exchange .hero-donut-step-3 {
+    animation-name: ex-donut-step-3;
+  }
+
+  .hero-scene-exchange .hero-donut-step-4 {
+    animation-name: ex-donut-step-4;
+  }
+
+  .hero-scene-exchange .hero-donut-step-5 {
+    animation-name: ex-donut-step-5;
+  }
+
+  .hero-scene-exchange .hero-donut-check {
+    animation-name: ex-donut-check;
+  }
+
+  .ex-mask-card {
+    opacity: 0;
+  }
+
+  .ex-mask-1 {
+    animation: ex-mask-seq-1 5.4s linear infinite both;
+  }
+
+  .ex-mask-2 {
+    animation: ex-mask-seq-2 5.4s linear infinite both;
+  }
+
+  .ex-mask-3 {
+    animation: ex-mask-seq-3 5.4s linear infinite both;
   }
 
   .hero-phone-backdrop {
@@ -917,6 +981,235 @@ button {
     93%, 100% {
       stroke-dashoffset: 0;
       opacity: 0;
+    }
+  }
+
+  @keyframes ex-donut-ring-1 {
+    0% {
+      stroke-dashoffset: 66;
+      stroke: #67f0ff;
+      opacity: 0;
+    }
+    4% {
+      stroke-dashoffset: 62;
+      stroke: #67f0ff;
+      opacity: 0.9;
+    }
+    14% {
+      stroke-dashoffset: 40;
+      stroke: #5ef2da;
+      opacity: 0.94;
+    }
+    28%, 58% {
+      stroke-dashoffset: 9;
+      stroke: #52eaac;
+      opacity: 0.97;
+    }
+    63%, 90% {
+      stroke-dashoffset: 0;
+      stroke: #4ade80;
+      opacity: 1;
+    }
+    95% {
+      stroke-dashoffset: 0;
+      stroke: #4ade80;
+      opacity: 0;
+    }
+    97%, 100% {
+      stroke-dashoffset: 66;
+      stroke: #67f0ff;
+      opacity: 0;
+    }
+  }
+
+  @keyframes ex-donut-ring-2 {
+    0% {
+      stroke-dashoffset: 72;
+      stroke: #67f0ff;
+      opacity: 0;
+    }
+    4% {
+      stroke-dashoffset: 68;
+      stroke: #67f0ff;
+      opacity: 0.9;
+    }
+    14% {
+      stroke-dashoffset: 46;
+      stroke: #5ef2da;
+      opacity: 0.94;
+    }
+    28%, 58% {
+      stroke-dashoffset: 12;
+      stroke: #52eaac;
+      opacity: 0.97;
+    }
+    63%, 90% {
+      stroke-dashoffset: 0;
+      stroke: #4ade80;
+      opacity: 1;
+    }
+    95% {
+      stroke-dashoffset: 0;
+      stroke: #4ade80;
+      opacity: 0;
+    }
+    97%, 100% {
+      stroke-dashoffset: 72;
+      stroke: #67f0ff;
+      opacity: 0;
+    }
+  }
+
+  @keyframes ex-donut-ring-3 {
+    0% {
+      stroke-dashoffset: 60;
+      stroke: #67f0ff;
+      opacity: 0;
+    }
+    4% {
+      stroke-dashoffset: 56;
+      stroke: #67f0ff;
+      opacity: 0.9;
+    }
+    14% {
+      stroke-dashoffset: 36;
+      stroke: #5ef2da;
+      opacity: 0.94;
+    }
+    28%, 58% {
+      stroke-dashoffset: 6;
+      stroke: #52eaac;
+      opacity: 0.97;
+    }
+    63%, 90% {
+      stroke-dashoffset: 0;
+      stroke: #4ade80;
+      opacity: 1;
+    }
+    95% {
+      stroke-dashoffset: 0;
+      stroke: #4ade80;
+      opacity: 0;
+    }
+    97%, 100% {
+      stroke-dashoffset: 60;
+      stroke: #67f0ff;
+      opacity: 0;
+    }
+  }
+
+  @keyframes ex-donut-step-1 {
+    0% {
+      opacity: 0;
+    }
+    4%, 9.9% {
+      opacity: 0.92;
+    }
+    10%, 100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes ex-donut-step-2 {
+    0%, 9.9%, 19%, 100% {
+      opacity: 0;
+    }
+    10%, 18.9% {
+      opacity: 0.92;
+    }
+  }
+
+  @keyframes ex-donut-step-3 {
+    0%, 18.9%, 28%, 100% {
+      opacity: 0;
+    }
+    19%, 27.9% {
+      opacity: 0.94;
+    }
+  }
+
+  @keyframes ex-donut-step-4 {
+    0%, 27.9%, 63%, 100% {
+      opacity: 0;
+    }
+    28%, 62.9% {
+      opacity: 0.95;
+    }
+  }
+
+  @keyframes ex-donut-step-5 {
+    0%, 62.9% {
+      opacity: 0;
+    }
+    63%, 72.5% {
+      opacity: 1;
+    }
+    75%, 100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes ex-donut-check {
+    0%, 73.5% {
+      stroke-dashoffset: 100;
+      opacity: 0;
+    }
+    74.5% {
+      stroke-dashoffset: 100;
+      opacity: 1;
+    }
+    80%, 90% {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+    95%, 100% {
+      stroke-dashoffset: 0;
+      opacity: 0;
+    }
+  }
+
+  @keyframes ex-mask-seq-1 {
+    0%, 35% {
+      opacity: 0;
+      transform: scale(0.84);
+    }
+    40%, 90% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    95%, 100% {
+      opacity: 0;
+      transform: scale(0.92);
+    }
+  }
+
+  @keyframes ex-mask-seq-2 {
+    0%, 44% {
+      opacity: 0;
+      transform: scale(0.84);
+    }
+    49%, 90% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    95%, 100% {
+      opacity: 0;
+      transform: scale(0.92);
+    }
+  }
+
+  @keyframes ex-mask-seq-3 {
+    0%, 53% {
+      opacity: 0;
+      transform: scale(0.84);
+    }
+    58%, 90% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    95%, 100% {
+      opacity: 0;
+      transform: scale(0.92);
     }
   }
 
@@ -2121,6 +2414,10 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ex-mask-card {
+    opacity: 1;
+  }
+
   .platform-page *,
   .platform-page *::before,
   .platform-page *::after {
