@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=72" />
+    <link rel="stylesheet" href="styles.css?v=88" />
   </head>
   <body class="platform-page">
     <header class="site-header">
@@ -124,13 +124,53 @@
         </div>
       </section>
 
-      <section class="platform-testimonial" aria-label="Customer testimonial">
-        <img class="testimonial-portrait" src="assets/figma/platform/testimonial.jpg" alt="Veza 360 customer" />
-        <div class="testimonial-content">
-          <blockquote>&quot;Veza 360’s platform transformed how we share specs with our distributors. We cut our admin time in half and eliminated pricing errors completely.&quot;</blockquote>
-          <p class="testimonial-attribution">CEO, Cyltex, LLC</p>
+      <section class="platform-testimonial testimonial-carousel" aria-label="Customer testimonials" aria-roledescription="carousel">
+        <div class="testimonial-viewport">
+          <div class="testimonial-track">
+            <article class="testimonial-slide" aria-hidden="false">
+              <img class="testimonial-portrait" src="assets/figma/platform/testimonial.jpg" width="150" height="150" alt="CEO, Cyltex, LLC" />
+              <div class="testimonial-content">
+                <blockquote>&ldquo;Veza 360’s platform transformed how we share specs with our distributors. We cut our admin time in half and eliminated pricing errors completely.&rdquo;</blockquote>
+                <p class="testimonial-attribution">CEO, Cyltex, LLC</p>
+              </div>
+            </article>
+            <article class="testimonial-slide" aria-hidden="true">
+              <img class="testimonial-portrait" src="assets/figma/platform/testimonial-2.jpg" width="150" height="150" alt="VP of Operations, Mid-Atlantic Safety Supply" loading="lazy" />
+              <div class="testimonial-content">
+                <blockquote>&ldquo;Updating thousands of safety SKUs used to take weeks of spreadsheets. With Veza 360, every distributor gets verified specs and datasheets the moment we publish.&rdquo;</blockquote>
+                <p class="testimonial-attribution">VP of Operations, Mid-Atlantic Safety Supply</p>
+              </div>
+            </article>
+            <article class="testimonial-slide" aria-hidden="true">
+              <img class="testimonial-portrait" src="assets/figma/platform/testimonial-3.jpg" width="150" height="150" alt="Director of Product Data, Apex Industrial Mfg." loading="lazy" />
+              <div class="testimonial-content">
+                <blockquote>&ldquo;Our channel partners used to call daily for missing CAD files and compliance sheets. Now everything lives in one cloud hub and stays automatically in sync.&rdquo;</blockquote>
+                <p class="testimonial-attribution">Director of Product Data, Apex Industrial Mfg.</p>
+              </div>
+            </article>
+            <article class="testimonial-slide" aria-hidden="true">
+              <img class="testimonial-portrait" src="assets/figma/platform/testimonial-4.jpg" width="150" height="150" alt="Channel Partner Manager, Crestline Distribution" loading="lazy" />
+              <div class="testimonial-content">
+                <blockquote>&ldquo;Onboarding a new OEM catalog went from days of manual reformatting to minutes. Veza 360 delivers clean, market-ready product feeds every single time.&rdquo;</blockquote>
+                <p class="testimonial-attribution">Channel Partner Manager, Crestline Distribution</p>
+              </div>
+            </article>
+            <article class="testimonial-slide" aria-hidden="true">
+              <img class="testimonial-portrait" src="assets/figma/platform/testimonial-5.jpg" width="150" height="150" alt="Supply Chain Director, Northstar PPE Group" loading="lazy" />
+              <div class="testimonial-content">
+                <blockquote>&ldquo;Version control alone paid for the platform in our first quarter. Nobody in our partner network is ever quoting discontinued parts or outdated price sheets anymore.&rdquo;</blockquote>
+                <p class="testimonial-attribution">Supply Chain Director, Northstar PPE Group</p>
+              </div>
+            </article>
+          </div>
         </div>
-        <img class="testimonial-dots" src="assets/figma/platform/testimonial-dots.svg" alt="" aria-hidden="true" />
+        <div class="testimonial-pagination" role="tablist" aria-label="Choose a testimonial">
+          <button class="testimonial-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Testimonial 1 of 5"></button>
+          <button class="testimonial-dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 2 of 5"></button>
+          <button class="testimonial-dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 3 of 5"></button>
+          <button class="testimonial-dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 4 of 5"></button>
+          <button class="testimonial-dot" type="button" role="tab" aria-selected="false" aria-label="Testimonial 5 of 5"></button>
+        </div>
         <img class="testimonial-quote" src="assets/figma/platform/testimonial-quote.svg" alt="" aria-hidden="true" />
       </section>
 
@@ -168,6 +208,6 @@
       <div class="copyright">© 2026 Veza 360. All Rights Reserved.</div>
     </footer>
 
-    <script src="script.js?v=6"></script>
+    <script src="script.js?v=8"></script>
   </body>
 </html>
