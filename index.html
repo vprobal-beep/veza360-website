@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=95" />
+    <link rel="stylesheet" href="styles.css?v=115" />
   </head>
   <body>
     <header class="site-header">
@@ -57,6 +57,14 @@
                       <feMergeNode in="blur" />
                       <feMergeNode in="SourceGraphic" />
                     </feMerge>
+                  </filter>
+                  <linearGradient id="ex-dim-bg" gradientUnits="userSpaceOnUse" x1="620" y1="60" x2="1440" y2="580">
+                    <stop offset="0%" stop-color="#2f7fc2" />
+                    <stop offset="52%" stop-color="#2268ac" />
+                    <stop offset="100%" stop-color="#18508f" />
+                  </linearGradient>
+                  <filter id="ex-dim-soft" x="-10%" y="-10%" width="120%" height="120%">
+                    <feGaussianBlur stdDeviation="2.2" />
                   </filter>
                 </defs>
 
@@ -134,6 +142,16 @@
                   <image class="ex-mask-card ex-mask-2" href="assets/veza360-pim-mask.webp" x="1178.5" y="314" width="50" height="46" opacity="0" />
                   <image class="ex-mask-card ex-mask-3" href="assets/veza360-pim-mask.webp" x="1178.5" y="470" width="50" height="46" opacity="0" />
                 </g>
+
+                <g class="hero-step-dimmers" filter="url(#ex-dim-soft)">
+                  <rect class="hero-step-dim ex-dim-pim" x="644" y="134" width="241" height="372" rx="18" fill="url(#ex-dim-bg)" />
+                  <rect class="hero-step-dim ex-dim-veza" x="940" y="242" width="154" height="154" rx="18" fill="url(#ex-dim-bg)" />
+                  <g class="hero-step-dim ex-dim-distributors" fill="url(#ex-dim-bg)">
+                    <rect x="1158" y="94" width="258" height="138" rx="18" />
+                    <rect x="1158" y="250" width="258" height="138" rx="18" />
+                    <rect x="1158" y="407" width="258" height="138" rx="18" />
+                  </g>
+                </g>
               </svg>
               <div class="hero-device-labels">
                 <div class="hero-device-label hero-device-label-pim">
@@ -186,6 +204,19 @@
                   <clipPath id="phoneScreenClip">
                     <rect x="1127" y="388" width="103" height="178" rx="9" ry="9" />
                   </clipPath>
+                  <linearGradient id="eco-dim-bg" gradientUnits="userSpaceOnUse" x1="620" y1="60" x2="1440" y2="580">
+                    <stop offset="0%" stop-color="#2f7fc2" />
+                    <stop offset="52%" stop-color="#2268ac" />
+                    <stop offset="100%" stop-color="#18508f" />
+                  </linearGradient>
+                  <filter id="eco-dim-soft" x="-10%" y="-10%" width="120%" height="120%">
+                    <feGaussianBlur stdDeviation="2.2" />
+                  </filter>
+                  <mask id="eco-dim-dashboard-mask">
+                    <rect x="708" y="148" width="486" height="342" rx="16" fill="#fff" />
+                    <rect x="642" y="400" width="110" height="190" rx="24" fill="#000" />
+                    <rect x="1107" y="308" width="142" height="284" rx="24" fill="#000" />
+                  </mask>
                 </defs>
 
                 <g class="hero-streams" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#hero-cyan-glow)">
@@ -365,6 +396,14 @@
                   <circle class="hero-status-halo hero-status-6" cx="1324.2" cy="379" r="9" />
                   <circle class="hero-status-core hero-status-6" cx="1324.2" cy="379" r="4.5" />
                 </g>
+
+                <g class="hero-step-dimmers" filter="url(#eco-dim-soft)">
+                  <rect class="hero-step-dim eco-dim-gas" x="642" y="400" width="110" height="190" rx="24" fill="url(#eco-dim-bg)" />
+                  <rect class="hero-step-dim eco-dim-dashboard" x="708" y="148" width="486" height="342" rx="16" fill="url(#eco-dim-bg)" mask="url(#eco-dim-dashboard-mask)" />
+                  <rect class="hero-step-dim eco-dim-database" x="1216" y="63" width="146" height="147" rx="16" fill="url(#eco-dim-bg)" />
+                  <rect class="hero-step-dim eco-dim-mobile" x="1107" y="308" width="142" height="284" rx="24" fill="url(#eco-dim-bg)" />
+                  <rect class="hero-step-dim eco-dim-testing" x="1320" y="266" width="102" height="226" rx="18" fill="url(#eco-dim-bg)" />
+                </g>
               </svg>
               <div class="hero-device-labels">
                 <div class="hero-device-label hero-device-label-gas">
@@ -419,26 +458,38 @@
             <a class="button button-primary" href="contact.html">Get in Touch</a>
           </div>
         </div>
+        <a class="hero-scroll-cue" href="#solutions" aria-label="Scroll down to Three Solutions">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14" />
+            <path d="M6 13l6 6 6-6" />
+          </svg>
+        </a>
       </section>
 
       <section class="solutions" id="solutions" aria-labelledby="solutions-title">
         <div class="content-container">
-          <h2 id="solutions-title">Three Solutions. One Partner.</h2>
+          <h2 id="solutions-title"><span class="solutions-title-lead">Three Solutions.</span> <span class="solutions-title-partner">One Partner.</span></h2>
           <div class="solution-grid">
             <article class="solution-card">
-              <img class="service-icon-art" src="assets/figma/card-product-icon.png" width="40" height="40" alt="" />
+              <span class="service-icon-wrap" aria-hidden="true">
+                <img class="service-icon-art" src="assets/aistudio/image_c7a26390.png" width="144" height="112" alt="" />
+              </span>
               <h3>Product Information Exchange</h3>
               <p>A powerful cloud platform to streamline specifications, pricing, and asset exchange between manufacturers and partners.</p>
               <a class="card-link" href="platform.html">Explore the Platform <img src="assets/figma/25973.svg" width="24" height="24" alt="" /></a>
             </article>
             <article class="solution-card">
-              <img class="service-icon-art" src="assets/figma/card-development-icon.png" width="40" height="40" alt="" />
+              <span class="service-icon-wrap" aria-hidden="true">
+                <img class="service-icon-art" src="assets/aistudio/image_6e175976.png" width="146" height="112" alt="" />
+              </span>
               <h3>Software Engineering</h3>
               <p>End-to-end custom software engineering with deep expertise in the Industrial Safety domain.</p>
               <a class="card-link" href="engineering.html">View Engineering <img src="assets/figma/25973.svg" width="24" height="24" alt="" /></a>
             </article>
             <article class="solution-card">
-              <img class="service-icon-art" src="assets/figma/card-qa-icon.png" width="40" height="40" alt="" />
+              <span class="service-icon-wrap" aria-hidden="true">
+                <img class="service-icon-art" src="assets/aistudio/image_aba48525.png" width="144" height="112" alt="" />
+              </span>
               <h3>IT &amp; QA Services</h3>
               <p>Get ongoing IT support or bring in an independent QA team to test a release.</p>
               <a class="card-link" href="it-qa.html">See Services <img src="assets/figma/25973.svg" width="24" height="24" alt="" /></a>
@@ -552,6 +603,6 @@
       <div class="copyright">© 2026 Veza 360. All Rights Reserved.</div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=13"></script>
   </body>
 </html>
