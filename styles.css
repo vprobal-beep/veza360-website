@@ -1988,22 +1988,20 @@ button {
   z-index: 2;
 }
 
-.advantage::before {
+.advantage-bg {
   position: absolute;
   z-index: 0;
   top: -9%;
-  right: -11%;
-  bottom: -9%;
   left: -11%;
+  display: block;
+  width: 122%;
+  height: 118%;
+  max-width: none;
   pointer-events: none;
-  background-color: var(--sky);
-  background-image: url("assets/aistudio/image_cbe82332.png");
-  background-repeat: no-repeat;
-  background-position: right center;
-  background-size: cover;
+  object-fit: cover;
+  object-position: right center;
   transform: translate3d(var(--adv-pan-x, 0%), var(--adv-pan-y, 0%), 0) scale(1.06);
   will-change: transform;
-  content: "";
 }
 
 .advantage::after {
@@ -2022,7 +2020,7 @@ button {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .advantage.is-scroll-pan::before {
+  .advantage.is-scroll-pan .advantage-bg {
     transition: transform 80ms linear;
   }
 }
@@ -3318,8 +3316,8 @@ button {
     padding: 72px 0;
   }
 
-  .advantage::before {
-    background-position: 78% top;
+  .advantage-bg {
+    object-position: 78% top;
   }
 
   .advantage::after {
